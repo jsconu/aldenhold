@@ -8,7 +8,13 @@ I was inspired by *Sword of Aragon* and *Civilization*, and wanted to build a su
 
 **Built with AI:** AI coding agents contributed to this project's implementation, as the commit history shows. [How I work with AI coding agents](https://github.com/jsconu/Ondatrace-Overview/blob/master/AI_COLLABORATION.md).
 
-[Play in your browser](https://jsconu.github.io/aldenhold/) · [Run locally](#play-the-prototype) · [Controls](#controls) · [Active backlog](docs/backlog.md) · [Implementation progress](docs/implementation-progress.md)
+[Play in your browser](https://jsconu.github.io/aldenhold/) · [Run locally](#play-the-prototype) · [Controls](#controls) · [Roadmap / active backlog](docs/backlog.md) · [Implementation progress](docs/implementation-progress.md)
+
+## Development and roadmap
+
+[Play the hosted prototype](https://jsconu.github.io/aldenhold/) to explore the current game. The [design notes](docs/design.md), [active backlog](docs/backlog.md) and [implementation progress](docs/implementation-progress.md) show how mechanics are planned and delivered. [Automated workflows](.github/workflows) cover testing and publishing.
+
+This is an evolving personal project, not a finished commercial game. Gameplay feedback and reproducible bug reports are welcome.
 
 ## What this project explores
 
