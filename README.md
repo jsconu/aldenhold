@@ -6,7 +6,7 @@ I was inspired by *Sword of Aragon* and *Civilization*, and wanted to build a su
 
 **Status:** Playable prototype in active development.
 
-**Built with AI:** AI coding agents contributed to this project's implementation, as the commit history shows. [How I work with AI coding agents](https://github.com/jsconu/Ondatrace-Overview/blob/master/AI_COLLABORATION.md).
+**Built with AI:** AI coding agents contributed to this project's implementation, as the commit history shows. [How I work with AI coding agents](https://github.com/jsconu/ondatrace-delivery-agents/blob/main/docs/AI_COLLABORATION.md).
 
 [Play in your browser](https://jsconu.github.io/aldenhold/) · [Run locally](#play-the-prototype) · [Controls](#controls) · [Roadmap / active backlog](docs/backlog.md) · [Implementation progress](docs/implementation-progress.md)
 
